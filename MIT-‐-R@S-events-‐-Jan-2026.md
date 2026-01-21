@@ -35,7 +35,7 @@ During the [Research At Scale](https://www.media.mit.edu/posts/research-at-scale
 * Sidney, Hex House
 
 
-## Jan 27 talks
+## Jan 27 - talks
 [Trouble Makers](https://troublemakershenzhen.com)
 
 * Arbor, uWaterloo
@@ -45,9 +45,8 @@ During the [Research At Scale](https://www.media.mit.edu/posts/research-at-scale
 * Willa Yang, uChicago
 
 
-## Jan 28 talks
+## Jan 28 - talks
 [Chaihuo](https://seeed-studio.github.io/MakerCamp/Chaihuo/) final presentations
-
 
 MIT residents:
 * Benjamin Weiss
@@ -61,10 +60,32 @@ MIT residents:
 * Shengtao Shen
 * Yufeng Zhao
 
-Selected affiliates residents
+Selected affiliates residents:
 * Evan Kahn
 * Darcy Neal
 * Willa Yang
 * Ran Zhou
 * Kelin Carolyn Zhang
 * Arbor
+
+
+
+***
+
+
+# Flyers archive:
+
+
+## Jan 23 flyer
+
+![RAS x TEA](https://github.com/user-attachments/assets/b5208e82-10de-4b1d-aace-8becdca8bce8)
+
+
+## Jan 24 flyer
+
+![RAS x Tropics](https://github.com/user-attachments/assets/19959c0a-4168-4f60-aaa8-31383141414b)
+
+
+## Jan 27 flyer
+
+![RAS x TM](https://github.com/user-attachments/assets/8ed4cc2e-70a4-4926-a046-e4dfc0bc2558)
