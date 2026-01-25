@@ -8,10 +8,10 @@ During the [Research At Scale](https://www.media.mit.edu/posts/research-at-scale
 
 * Alex Antsipkin, PCBlabs
 * Eden Redman, NAT
+* Kelin Zhang, Poetry Camera
 * Noah Olsen, Noisebridge
 * Jonathan Fiene, Bergsonne Labs / MPI
 * Miyu Horiuchi, Replicater
-* Yuxiang Cheng, Harvard / MIT
 
 
 ## Jan 24 - talks
@@ -46,7 +46,7 @@ During the [Research At Scale](https://www.media.mit.edu/posts/research-at-scale
 
 
 ## Jan 28 - talks
-[Chaihuo](https://seeed-studio.github.io/MakerCamp/Chaihuo/) final presentations
+[Chaihuo](https://seeed-studio.github.io/MakerCamp/Chaihuo) => [final presentations](https://mp.weixin.qq.com/s/HEMtgpAPG2cdFXXChRWqWg)
 
 MIT residents:
 * Benjamin Weiss
@@ -86,6 +86,16 @@ Selected affiliates residents:
 ![RAS x Tropics](https://github.com/user-attachments/assets/19959c0a-4168-4f60-aaa8-31383141414b)
 
 
+## Jan 25 flyer
+
+![Performance @ Robot Theater](https://github.com/user-attachments/assets/dd1fb9e8-2511-4b9f-8f33-f0854ab9918d)
+
+
 ## Jan 27 flyer
 
 ![RAS x TM](https://github.com/user-attachments/assets/8ed4cc2e-70a4-4926-a046-e4dfc0bc2558)
+
+
+## Jan 28 flyer
+
+![Final presentations @ Chaihuo](https://github.com/user-attachments/assets/3351cede-e53d-422d-9755-1782a06b9371)
